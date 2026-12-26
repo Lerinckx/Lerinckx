@@ -1,12 +1,6 @@
 # Maxime Lerinckx
 
-**Élève-ingénieur en 2e année à l’[ENSEA](https://www.ensea.fr)** · Majeure Informatique, option Sécurité des Systèmes d’Information (SSI)
-
-> 🎯 **Je recherche un stage assistant ingénieur de 4 mois (15 avril – 20 août 2027)**
-> en cybersécurité, développement logiciel, systèmes embarqués ou traitement du signal.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Maxime_Lerinckx-0A66C2?style=for-the-badge)](https://linkedin.com/in/maxime-lerinckx-03a56438a)
-[![Email](https://img.shields.io/badge/Email-maxime.lerinckx%40ensea.fr-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:maxime.lerinckx@ensea.fr)
+**Élève-ingénieur en 2e année à l’[ENSEA](https://www.ensea.fr)**
 
 ## 🛠️ Compétences
 
