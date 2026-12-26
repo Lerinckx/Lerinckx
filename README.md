@@ -6,7 +6,6 @@
 > en cybersécurité, développement logiciel, systèmes embarqués ou traitement du signal.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Maxime_Lerinckx-0A66C2?style=for-the-badge)](https://linkedin.com/in/maxime-lerinckx-03a56438a)
-[![Portfolio](https://img.shields.io/badge/Portfolio-détaillé-4285F4?style=for-the-badge&logo=googledocs&logoColor=white)](https://docs.google.com/document/d/137TtgCJ-_0YKqpsiTinwujN4GK_Gc_sygrXJQREQjYM/edit?usp=sharing)
 [![Email](https://img.shields.io/badge/Email-maxime.lerinckx%40ensea.fr-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:maxime.lerinckx@ensea.fr)
 
 ## 🛠️ Compétences
